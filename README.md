@@ -26,7 +26,7 @@ CHH would also like to see some enhancements, including making the system more u
 
 ### Figma Wireframes
 
-To understand what is being built, explore the wireframes for (creating a request)[https://www.figma.com/file/PgYaf0sV88x6P9UxoEgXJB/Reach4Help-Organization-Dashboard?node-id=1224%3A3203] and the (flow for after the request is created)[https://www.figma.com/file/PgYaf0sV88x6P9UxoEgXJB/Reach4Help-Organization-Dashboard?node-id=2087%3A6546]. 
+To understand what is being built, explore the wireframes for [creating a request](https://www.figma.com/file/PgYaf0sV88x6P9UxoEgXJB/Reach4Help-Organization-Dashboard?node-id=1224%3A3203) and the [flow for after the request is created](https://www.figma.com/file/PgYaf0sV88x6P9UxoEgXJB/Reach4Help-Organization-Dashboard?node-id=2087%3A6546). 
 **IGNORE** the page title which says "Help us make a difference". It should be something like "What do you need?"
 
 If you have questions, ask in the #team-chh Slack channel.
