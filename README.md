@@ -14,7 +14,7 @@ CHH's current Airtable implementation is expensive and in the current solution t
 
 ### Existing Forms
 
-Please view the current forms (but don't submit) by going to https://covid19helphub.org/ and clicking on Get Help or Get Involved.
+Please view the current forms (but don't submit) by going to https://covid19helphub.org and clicking on Get Help or Get Involved.
 
 ### New Functionality
 
