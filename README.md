@@ -52,7 +52,7 @@ The frontend currently uses local storage. The backend which is in Prisma and Gr
 
 ## Contributing
 
-Look for issues on GitHub that are not assigned. Comment on the issue you would like to work on and assign it to yourself. Please fork the repo and submit a pull request.
+Look for issues on GitHub that are not assigned and comment on the issue you would like to work on. Please fork the repo and submit a pull request with the title "#<issue number>: <issue title>". 
 
 If you have questions, join our [Slack](https://join.slack.com/t/reach4help/shared_invite/zt-dfw74tza-3kB82faJgZMZObQ_x~gadg) channel and post in the #team-chh channel.
 
