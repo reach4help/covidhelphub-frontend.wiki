@@ -29,7 +29,7 @@ CHH would also like to see some enhancements, including making the system more u
 To understand what is being built, explore the wireframes for [creating a request](https://www.figma.com/file/PgYaf0sV88x6P9UxoEgXJB/Reach4Help-Organization-Dashboard?node-id=1224%3A3203) and the [flow for after the request is created](https://www.figma.com/file/PgYaf0sV88x6P9UxoEgXJB/Reach4Help-Organization-Dashboard?node-id=2087%3A6546). 
 **IGNORE** the page title which says "Help us make a difference". It should be something like "What do you need?"
 
-If you have questions, ask in the #team-chh Slack channel.
+If you have questions, ask in the #team-development Slack channel.
 
 ### Figma Tips
 
@@ -48,13 +48,13 @@ yarn start # start web server
 
 **Backend**
 
-The frontend currently uses local storage. The backend which is in Prisma and GraphQL is in research. To work on the backend post in #team-chh in Slack.
+The frontend currently uses local storage. The backend which is in Prisma and GraphQL is in research. To work on the backend post in #team-development in Slack.
 
 ## Contributing
 
 Look for issues on GitHub that are not assigned and comment on the issue you would like to work on. Please fork the repo and submit a pull request with a title in the format "#issue number: issue title".
 
-If you have questions, join our [Slack](https://join.slack.com/t/reach4help/shared_invite/zt-dfw74tza-3kB82faJgZMZObQ_x~gadg) channel and post in the #team-chh channel.
+If you have questions, join our [Slack](https://join.slack.com/t/reach4help/shared_invite/zt-dfw74tza-3kB82faJgZMZObQ_x~gadg) channel and post in the #team-development channel.
 
 CHH will use [Zenhub](https://app.zenhub.com/workspaces/covidhelphub-6188042fe2eabc0014b24561/board?repos=422921398,425555966) to prioritize issues and track status.
 
