@@ -70,3 +70,4 @@ This is a collection of unscheduled design changes that have been discussed. Sug
 * Suggested change: volunteers should not be able to indicate their interest in requests/accept requests via email. Tracking emails is difficult and making someone from the organization read emails is not very efficient. Instead, we can have all volunteers log in and accept requests on CHH
 * Suggested change: give volunteers agency to accept requests, instead of having the organization assign them requests. Note that this model may work well for some organizations and not at all for others, so there would probably have to be a setting to allow this or not
 * Suggested change: make filters column-level (like excel) instead of having them in a separate panel
+* Suggested change: remove pop-ups which are disruptive and do not use space effectively. Instead, use some kind of hideable panel or (if it is necessary for the user to do this task before continuing) use a new page
