@@ -44,21 +44,21 @@ Version 0.1.0 is focused on organization workflows, so volunteer and beneficiary
     * Organization can search/sort volunteers table
     * Volunteer is not emailed when organization assigns them
 
-### Scheduled Requests
+### In Progress Requests
 
-* Assign a volunteer to an open request moves the request to the scheduled section
+* Assign a volunteer to an open request moves the request to the in progress section
     * Volunteers accepting/declining request assignment is not supported
 
 ### Closed Requests
 
-* Organization can close a scheduled request
+* Organization can close a in progress request
     * It is assumed the organization knows when the request is closed
 
 ### Cancelled Requests
 
-* Organization can cancel open or scheduled requests
+* Organization can cancel open or in progress requests
 
-No other request stages will be supported in 0.1.0.
+Matching and scheduled requests will not be supported in 0.1.0.
 
 
 # Other Design Changes
