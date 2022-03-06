@@ -1,10 +1,14 @@
 # Styling Guideline
 
+
 The styling of the components is performed using React Bootstrap along with Styled Components. The [figma styling sheet](https://www.figma.com/file/PgYaf0sV88x6P9UxoEgXJB/Reach4Help-Organization-Dashboard?node-id=1266%3A162) can be referenced for default styling as well as the names of custom styling variables.
 
 - Please use React Bootstrap components as much as possible utilizing the custom Bootstrap theme variables located inside _src/theme/bootstrap_ folder. 
 - Styled Components should only be used if Bootstrap components are not available or if the required component is significantly different from what's available in the bootstrap library (e.g. making the vertical navbar from the bootstrap's horizontal navbar).
+- For typography, try to use the direct HTML elements (h1, h2 .., p) as much as possible.
 - The app doesn't need to look exactly as the [Figma Design](https://www.figma.com/file/PgYaf0sV88x6P9UxoEgXJB/Reach4Help-Organization-Dashboard?node-id=894%3A856), slight variations is acceptable as long as it matches the overall theme and looks good.
+
+***
 
 ## Using React Bootstrap
 
@@ -26,6 +30,8 @@ This will give a button component styled with gray1 (#333333) color : `<Button v
 To customize background color of specific components, `className="bg-gray1"`
 
 To change the font size and line height, `className="fs-large lh-large"`
+
+***
 
 ## Using Styled Components
 
@@ -49,4 +55,10 @@ return (
   <StyledDiv> children </StyledDiv>
 )
 ```
+### General guidelines for styled components
+* If you are looking to style a bootstrap component, e.g. a Navbar, use "Styled" as a prefix to name the styled component name - `StyledNavbar`. 
+* Use relative units like ems and rems, or percentages and viewport units to size containers, padding, etc.
+
+
+
 
