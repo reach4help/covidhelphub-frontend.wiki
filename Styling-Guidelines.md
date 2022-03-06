@@ -5,7 +5,7 @@ The styling of the components is performed using React Bootstrap along with Styl
 
 - Please use React Bootstrap components as much as possible utilizing the custom Bootstrap theme variables located inside _src/theme/bootstrap_ folder. 
 - Styled Components should only be used if Bootstrap components are not available or if the required component is significantly different from what's available in the bootstrap library (e.g. making the vertical navbar from the bootstrap's horizontal navbar).
-- For typography, try to use the direct HTML elements (h1, h2 .., p) as much as possible.
+- For typography, try to use the HTML elements (h1, h2 .., p) directly as much as possible.
 - The app doesn't need to look exactly as the [Figma Design](https://www.figma.com/file/PgYaf0sV88x6P9UxoEgXJB/Reach4Help-Organization-Dashboard?node-id=894%3A856), slight variations is acceptable as long as it matches the overall theme and looks good.
 
 ***
